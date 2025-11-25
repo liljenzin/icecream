@@ -100,6 +100,8 @@ static void dcc_show_usage()
         "   ICECC_COMPRESSION          if set, the libzstd compression level (1 to 19, default: 1)\n"
         "   ICECC_ENV_COMPRESSION      compression type for icecc environments [none|gzip|bzip2|zstd|xz|gzip]\n"
         "   ICECC_SLOW_NETWORK         set to 1 to send network data in smaller chunks\n"
+        "   ICECC_BUILD_ROOT           set to root where extra files are located, used to strip the path up\n"
+        "                              to the actual worktree.\n"
         );
 }
 
